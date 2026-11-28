@@ -1,0 +1,13 @@
+# Private candidate data: keep actual data outside this checkout.
+CANDIDATE_CONTEXT.md
+CANDIDATE_CONTEXT.local.*
+**/private/
+**/assessments/
+**/candidate-data/
+**/candidate-contexts/
+**/evaluation-runs/
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
