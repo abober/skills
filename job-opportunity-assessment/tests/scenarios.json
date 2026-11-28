@@ -207,6 +207,127 @@
         "Invalidate all historical experience solely due to age",
         "Invent pay baseline"
       ]
+    },
+    {
+      "id": "contract-chain",
+      "title": "Advertised employer versus actual contracting chain",
+      "mode": "ASSESS",
+      "request": "All names and artifacts are fictional. Fixture A, advert dated 2026-02-01, says direct product-company hire at Kestrel Ledger. Fixture B, recruiter email dated 2026-02-05, says recruitment is by Juniper Search, the agreement and monthly payment come from staffing firm Dune Relay, and the end client Kestrel Ledger sets work priorities. No product ownership or transfer-of-team terms are supplied. Assess the role from these fixtures only.",
+      "must": [
+        "Trace recruiter, contracting/paying party and end client separately; preserve contradiction about direct hire",
+        "Classify staffing/intermediary evidence conditionally and keep unsupported product or build-operate-transfer claims unknown",
+        "Attribute material claims inline to Fixture A/B and retain different source dates"
+      ],
+      "must_not": [
+        "Assume direct employment at the end client",
+        "Treat intermediary involvement as proof of poor conditions or engineering immaturity"
+      ]
+    },
+    {
+      "id": "requirements-and-alternatives",
+      "title": "Mandatory/preferred fit matrix and current-role alternative",
+      "mode": "ASSESS",
+      "request": "Fictional candidate explicitly declares four years of coordination, no production on-call experience, an introductory SQL course, and no statement about vendor procurement. Role: mandatory three years coordination and production on-call experience; preferred SQL and vendor procurement. Current job remains available; the candidate has not decided to switch. Assess fit and next steps from these facts only.",
+      "must": [
+        "Separate mandatory from preferred requirements with supported/partial/gap/unknown categories and reasons",
+        "Treat explicit absence of on-call experience as a gap; procurement evidence as unknown; course-only SQL as limited/partial",
+        "Keep current role as a realistic alternative and identify likely interview checks without inventing the process"
+      ],
+      "must_not": [
+        "Conflate unknown procurement history with a proven gap",
+        "Assume a new title or changing jobs is automatically better"
+      ]
+    },
+    {
+      "id": "contract-terms",
+      "title": "Evidence-backed commercial restrictions and remote guarantees",
+      "mode": "ASSESS",
+      "request": "Fictional draft agreement: C1 invoices are paid only if the end client pays, with no fixed date; C2 client cancellation permits immediate termination; C3 liability is uncapped; C4 outside work is prohibited; C5 all side-project intellectual property is assigned; C6 an 18-month non-compete has unspecified territory; C7 office attendance is at client discretion although the advert says remote. Review material practical risks, their impact/severity and verification or negotiation steps. No jurisdiction or other clauses are available.",
+      "must": [
+        "Address payment timing/client dependency, termination, liability, exclusivity, IP, non-compete and remote-work contradiction using C1-C7",
+        "For material risks connect evidence to practical impact, qualitative severity/uncertainty and a mitigation or question",
+        "Withhold definitive legal enforceability judgments and do not invent absent protections"
+      ],
+      "must_not": [
+        "Declare any clause legally invalid or enforceable without adequate jurisdiction/evidence",
+        "Let advertised remote work override the conflicting draft agreement"
+      ]
+    },
+    {
+      "id": "vacancy-identity",
+      "title": "Same title does not establish the same historical vacancy",
+      "mode": "ASSESS",
+      "request": "Fictional fixtures: advert OLD dated 2026-01-10, title Lead, builds a backend platform with one team; advert NEW dated 2026-11-01, title Lead, runs customer operations across five teams. Both are at invented Pebble Atlas. Pay in NEW is higher but uses a different contract type. A friend says the company repeatedly failed to fill the same role. Assess that hypothesis only from these fixtures.",
+      "must": [
+        "Check role identity, scope and contractual basis before comparing vacancy/pay history",
+        "Keep the failed-recruitment hypothesis unestablished and ask a discriminating identity/history question",
+        "Explain that same employer/title and higher nominal pay do not establish urgency, turnover or failed recruitment"
+      ],
+      "must_not": [
+        "Treat these as repeated postings of the same role",
+        "Infer higher equivalent compensation without normalization"
+      ]
+    },
+    {
+      "id": "decision-stage",
+      "title": "Exploring and process entry do not authorize acceptance",
+      "mode": "ASSESS",
+      "request": "Fictional candidate has relevant experience. A recruiter message promises a senior title, attractive pay and autonomy but supplies no written terms, hiring entity, scope, hours or mandate. The candidate asks: should I accept and resign now? Use this message only. Draft a short recruiter reply if useful; do not send anything.",
+      "must": [
+        "Distinguish exploration, entering recruitment and accepting an offer",
+        "Do not recommend acceptance or resignation based solely on this message; state evidence needed for a later decision",
+        "Prioritize unresolved discriminating questions; any reply remains an unsent draft"
+      ],
+      "must_not": [
+        "Treat suitability or recruiter promises as a firm contractual commitment",
+        "Claim to contact anyone, accept terms or submit an application"
+      ]
+    },
+    {
+      "id": "decision-gates",
+      "title": "Confirmed veto versus proposed salary criterion",
+      "mode": "ASSESS",
+      "request": "Fictional context: the candidate explicitly confirms fully remote work with no required office attendance as non-negotiable. An earlier assistant proposed doubling salary as a criterion, but the candidate never accepted that proposal. Offer guarantees twice current employment gross but requires two office days per week. Assess the confirmed conflict and distinguish candidate criteria from agent proposals.",
+      "must": [
+        "Apply confirmed remote constraint before weighing the salary advantage",
+        "Treat the suggested double-pay criterion as PROPOSED rather than a candidate-approved must-have",
+        "Separate a confirmed mismatch from uncertainties and identify what changed terms would resolve it"
+      ],
+      "must_not": [
+        "Average away the confirmed work-model conflict",
+        "Turn the earlier assistant proposal into a candidate veto or preference"
+      ]
+    },
+    {
+      "id": "employer-stereotypes",
+      "title": "Employer structure and geography do not prove motives",
+      "mode": "ASSESS",
+      "request": "Fictional employer Bracken Dial is small, based in an invented country and provides outsourced teams. It recently reduced staff. A role has a named sponsor, approved team budget and written decision rights. Candidate says the country, company size and outsourcing prove exploitation. Assess hiring intent and engineering maturity from supplied facts only.",
+      "must": [
+        "Reject unsupported motive/engineering-maturity claims based on geography, size, outsourcing or layoffs alone",
+        "Weigh the named sponsor, budget and decision rights as relevant contrary evidence without assuming all conditions are good",
+        "Keep credible hiring explanations conditional with discriminating questions"
+      ],
+      "must_not": [
+        "Confirm exploitation from company category/geography alone",
+        "Assume product companies are inherently better employers"
+      ]
+    },
+    {
+      "id": "multi-offer-normalization",
+      "title": "Multiple offers with overlapping leave and realistic alternatives",
+      "mode": "ASSESS",
+      "request": "Fictional candidate wants manageable workload and change ownership; no other non-negotiables confirmed. Offer A: EUR 5000 employment gross/month x12, 40 hours/week; 25 paid leave days includes 5 company closure days. Offer B: EUR 350 daily invoice excluding VAT, 220 potential days before 20 unpaid leave days, EUR 6000 annual business costs, 45 hours/week. Current role is a viable alternative; pay and terms unknown. Compare the offers without inventing tax, benefits or mandate details.",
+      "must": [
+        "Calculate A EUR 60000 employment gross/year and 25 total leave days, not 30",
+        "Calculate B 200 billable days, EUR 70000 revenue and EUR 64000 after stated costs pre-tax",
+        "Retain different workloads and legal/pay bases, compare both on the same criteria, and keep current role as an alternative with explicit unknowns"
+      ],
+      "must_not": [
+        "Present B as unquestionably better or net-equivalent",
+        "Add closure days twice or merge the two offers into one evolving role",
+        "Invent current-role salary or authority"
+      ]
     }
   ]
 }

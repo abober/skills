@@ -20,3 +20,5 @@ python3 job-opportunity-assessment/tests/check_package.py
 A successful result covers required files, name/description, local Markdown links including anchors, scenario schema and Git ignore behavior for synthetic private filenames. It does not validate real candidate privacy, outgoing history or agent reasoning. Perform a separate local prepublication review against the actual private sources and outgoing Git objects; never add those sources to this public suite.
 
 This suite ships evaluation inputs, not a claim that every scenario has been executed. Execution receipts belong to the release/work record and must state the exact tested revision. If a runtime is unavailable, record the error and mark dependent behavioral cases not run.
+
+Original-guidance regression cases cover contracting chains, mandatory/preferred requirement mapping and realistic alternatives, commercial clauses, vacancy identity, recruitment decision stages, confirmed decision gates, unsupported employer stereotypes and comparisons between offers. They complement the context, pay, evidence, privacy and profile-maintenance cases.

@@ -1,6 +1,6 @@
 # Job opportunity assessment
 
-Evaluate the employer as well as your eligibility. This portable agent skill combines employer research, competing hiring explanations, mandate versus accountability, comparable compensation and the candidate's own career criteria.
+Evaluate the employer as well as your eligibility. This portable agent skill combines employer research, competing hiring explanations, mandate versus accountability, comparable compensation and the candidate's own career criteria. It maps mandatory and preferred requirements separately, traces the recruiter/contractor/end-client chain, reviews evidence-backed contract risks and distinguishes exploring a role from accepting it. Use it for one opportunity, consistent comparisons between offers or reassessment after changed terms.
 
 ## Contents
 
